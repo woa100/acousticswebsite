@@ -804,6 +804,9 @@ footer {
     /* Typography Mobile Adjustments */
     h1 {
         font-size: 2.4rem;
+         letter-spacing: 0.02em;
+       font-kerning: normal;
+       text-rendering: geometricPrecision;
     }
 
     h2 {
