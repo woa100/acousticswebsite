@@ -244,26 +244,22 @@ nav {
 
 /* Logo Styling */
 .logo {
-    font-size: var(--font-size-logo);
-    font-weight: var(--font-weight-semibold);
-    color: var(--color-primary);
-    text-decoration: none;
-    transition: color var(--transition-fast);
+    --logo-height: 40px;      /* SIZE (desktop) */
+    --logo-offset-x: 0px;     /* POSITION: positive moves right */
+    --logo-offset-y: 0px;     /* POSITION: positive moves down */
+    display: block;
+    min-width: 0;
+    margin-right: var(--spacing-md);   /* minimum gap before the hamburger */
 }
 
-.logo .lighttext {
-    font-weight: var(--font-weight-normal);
-}
-
-/* Make separator in logo go away in mobile mode */
-@media (max-width: 768px) {
-    .separator {
-        display: none;
-    }
-    .logo .lighttext {
-        display: inline-block;
-        margin-left: 0;
-    }
+.logo img {
+    display: block;
+    height: var(--logo-height);
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+    transform: translate(var(--logo-offset-x), var(--logo-offset-y));
 }
 
 /* Mobile Navigation Elements */
@@ -783,9 +779,7 @@ footer {
     }
 
     .logo {
-        font-size: 1.2rem;
-        line-height: 1.2;
-        max-width: 200px;
+        --logo-height: 36px;  /* SIZE (mobile) */
     }
 
     /* Service Box Mobile Layout */
