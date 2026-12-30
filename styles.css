@@ -978,7 +978,7 @@ footer {
 }
 
 .memberships-logos a {
-    flex: 0 1 300px;        /* SIZE: 300px wide, shrinks only when space runs out */
+    flex: 0 1 200px;        /* SIZE: 300px wide, shrinks only when space runs out */
     min-width: 0;           /* allows logos to shrink below their file width */
 }
 
