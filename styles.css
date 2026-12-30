@@ -961,6 +961,38 @@ footer {
     }
 }
 
+/* ==========================================================================
+   HOMEPAGE PROFESSIONAL MEMBERSHIPS SECTION
+   ========================================================================== */
+
+#memberships {
+    background-color: var(--color-bg-light);
+}
+
+/* One row of logos, left-aligned with the section heading */
+.memberships-logos {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;              /* SPACING between logos */
+}
+
+.memberships-logos a {
+    flex: 0 1 300px;        /* SIZE: 300px wide, shrinks only when space runs out */
+    min-width: 0;           /* allows logos to shrink below their file width */
+}
+
+.memberships-logos img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.memberships-logos a:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+}
+
 
 /* ==========================================================================
    BLOG POST STYLES
